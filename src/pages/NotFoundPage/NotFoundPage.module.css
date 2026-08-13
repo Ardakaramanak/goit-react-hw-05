@@ -1,0 +1,22 @@
+.container {
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.container h1 {
+  margin-bottom: 16px;
+}
+
+.container p {
+  margin-bottom: 20px;
+}
+
+.link {
+  color: #1d3557;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #e63946;
+}

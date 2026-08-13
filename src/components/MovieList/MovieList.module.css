@@ -1,0 +1,20 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 24px;
+}
+
+.item {
+  font-size: 16px;
+}
+
+.link {
+  color: #1d3557;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #e63946;
+  text-decoration: underline;
+}

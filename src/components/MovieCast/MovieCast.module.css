@@ -1,0 +1,30 @@
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 24px;
+  padding: 24px 0;
+}
+
+.item {
+  list-style: none;
+}
+
+.image {
+  width: 150px;
+  height: 225px;
+  object-fit: cover;
+}
+
+.noImage {
+  width: 150px;
+  height: 225px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eee;
+}
+
+.name {
+  margin-top: 10px;
+  font-weight: 600;
+}
